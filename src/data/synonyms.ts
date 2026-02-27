@@ -1,0 +1,60 @@
+export interface SynonymPair {
+  common: string;
+  advanced: string;
+  meaningBn: string;
+  exampleEn: string;
+  exampleBn: string;
+}
+
+export const SYNONYMS: SynonymPair[] = [
+  { common: "Important", advanced: "Crucial", meaningBn: "গুরুত্বপূর্ণ", exampleEn: "Education is crucial for personal development.", exampleBn: "শিক্ষা ব্যক্তিগত উন্নয়নের জন্য গুরুত্বপূর্ণ।" },
+  { common: "Big", advanced: "Massive", meaningBn: "বিশাল", exampleEn: "The project required a massive investment.", exampleBn: "প্রকল্পটির জন্য বিশাল বিনিয়োগ প্রয়োজন ছিল।" },
+  { common: "Small", advanced: "Minute", meaningBn: "ক্ষুদ্র", exampleEn: "There are minute differences between the two plans.", exampleBn: "দুই পরিকল্পনার মধ্যে ক্ষুদ্র পার্থক্য আছে।" },
+  { common: "Good", advanced: "Exceptional", meaningBn: "অসাধারণ", exampleEn: "She did an exceptional job in her presentation.", exampleBn: "তার উপস্থাপনায় তিনি অসাধারণ কাজ করেছেন।" },
+  { common: "Bad", advanced: "Detrimental", meaningBn: "ক্ষতিকর", exampleEn: "Smoking is detrimental to health.", exampleBn: "ধূমপান স্বাস্থ্যের জন্য ক্ষতিকর।" },
+  { common: "Like", advanced: "Admire", meaningBn: "পছন্দ করা/প্রশংসা করা", exampleEn: "I truly admire her dedication.", exampleBn: "আমি সত্যিই তার সমর্পণকে প্রশংসা করি।" },
+  { common: "Help", advanced: "Facilitate", meaningBn: "সহায়তা করা", exampleEn: "The teacher facilitated the learning process.", exampleBn: "শিক্ষক শিক্ষার প্রক্রিয়াকে সহায়তা করেছিলেন।" },
+  { common: "Show", advanced: "Demonstrate", meaningBn: "প্রদর্শন করা", exampleEn: "The experiment demonstrates the effect of heat.", exampleBn: "পরীক্ষাটি তাপের প্রভাবকে প্রদর্শন করে।" },
+  { common: "Use", advanced: "Utilize", meaningBn: "ব্যবহার করা", exampleEn: "You should utilize your time wisely.", exampleBn: "আপনাকে আপনার সময় বুদ্ধিমানের সাথে ব্যবহার করা উচিত।" },
+  { common: "Think", advanced: "Contemplate", meaningBn: "চিন্তা করা", exampleEn: "She contemplated the consequences of her decision.", exampleBn: "তিনি তার সিদ্ধান্তের পরিণতি নিয়ে চিন্তা করলেন।" },
+  { common: "Say", advanced: "Assert", meaningBn: "বলা/দাবি করা", exampleEn: "He asserted that he was innocent.", exampleBn: "তিনি দাবী করলেন যে তিনি নির্দোষ।" },
+  { common: "Make", advanced: "Construct", meaningBn: "তৈরি করা", exampleEn: "They constructed a new bridge over the river.", exampleBn: "তারা নদীর উপর একটি নতুন সেতু তৈরি করেছেন।" },
+  { common: "Need", advanced: "Require", meaningBn: "প্রয়োজন", exampleEn: "The job requires advanced computer skills.", exampleBn: "চাকরির জন্য উন্নত কম্পিউটার দক্ষতার প্রয়োজন।" },
+  { common: "Find", advanced: "Discover", meaningBn: "আবিষ্কার করা", exampleEn: "Scientists discovered a new species of bird.", exampleBn: "বিজ্ঞানীরা একটি নতুন পাখির প্রজাতি আবিষ্কার করেছেন।" },
+  { common: "Get", advanced: "Obtain", meaningBn: "অর্জন করা", exampleEn: "He obtained permission to conduct the research.", exampleBn: "তিনি গবেষণা পরিচালনার অনুমতি অর্জন করেছেন।" },
+  { common: "Important", advanced: "Pivotal", meaningBn: "মুখ্য/গুরুত্বপূর্ণ", exampleEn: "Technology plays a pivotal role in education.", exampleBn: "শিক্ষায় প্রযুক্তি মুখ্য ভূমিকা পালন করে।" },
+  { common: "People", advanced: "Individuals", meaningBn: "মানুষ/ব্যক্তি", exampleEn: "The survey targeted 500 individuals.", exampleBn: "জরিপটি ৫০০ ব্যক্তিকে লক্ষ্য করে করা হয়েছে।" },
+  { common: "Place", advanced: "Venue", meaningBn: "স্থান", exampleEn: "The conference venue was impressive.", exampleBn: "কনফারেন্সের স্থানটি চমৎকার ছিল।" },
+  { common: "Work", advanced: "Undertake", meaningBn: "কাজ করা", exampleEn: "She undertook a significant research project.", exampleBn: "তিনি একটি গুরুত্বপূর্ণ গবেষণা প্রকল্পে কাজ করেছিলেন।" },
+  { common: "Time", advanced: "Duration", meaningBn: "সময়কাল", exampleEn: "The duration of the exam is three hours.", exampleBn: "পরীক্ষার সময়কাল তিন ঘণ্টা।" },
+  { common: "Way", advanced: "Approach", meaningBn: "উপায়", exampleEn: "We need a new approach to solve this problem.", exampleBn: "আমাদের এই সমস্যা সমাধানের জন্য নতুন উপায় প্রয়োজন।" },
+  { common: "Help", advanced: "Aid", meaningBn: "সাহায্য", exampleEn: "International organizations aid developing countries.", exampleBn: "আন্তর্জাতিক সংস্থাগুলো উন্নয়নশীল দেশগুলোকে সাহায্য করে।" },
+  { common: "Change", advanced: "Transform", meaningBn: "পরিবর্তন করা", exampleEn: "The city is transforming rapidly.", exampleBn: "শহরটি দ্রুত পরিবর্তন হচ্ছে।" },
+  { common: "Show", advanced: "Illustrate", meaningBn: "প্রদর্শন করা", exampleEn: "The diagram illustrates the water cycle.", exampleBn: "চিত্রটি জলচক্র প্রদর্শন করে।" },
+  { common: "Start", advanced: "Initiate", meaningBn: "শুরু করা", exampleEn: "They initiated a new community program.", exampleBn: "তারা একটি নতুন কমিউনিটি প্রোগ্রাম শুরু করেছেন।" },
+  { common: "Think", advanced: "Reflect", meaningBn: "চিন্তা করা", exampleEn: "He reflected on his past mistakes.", exampleBn: "তিনি তার অতীতের ভুলগুলো নিয়ে চিন্তা করেছিলেন।" },
+  { common: "Take", advanced: "Seize", meaningBn: "গ্রহণ করা", exampleEn: "She seized the opportunity to travel abroad.", exampleBn: "তিনি বিদেশে ভ্রমণের সুযোগ গ্রহণ করলেন।" },
+  { common: "Look", advanced: "Observe", meaningBn: "দেখা", exampleEn: "The scientist observed the behavior of ants.", exampleBn: "বিজ্ঞানীটি পিপড়ের আচরণ লক্ষ্য করলেন।" },
+  { common: "Need", advanced: "Necessitate", meaningBn: "প্রয়োজন", exampleEn: "The situation necessitates immediate action.", exampleBn: "পরিস্থিতি তাত্ক্ষণিক পদক্ষেপ প্রয়োজন।" },
+  { common: "Ask", advanced: "Inquire", meaningBn: "জিজ্ঞাসা করা", exampleEn: "He inquired about the train schedule.", exampleBn: "তিনি ট্রেনের সময়সূচি সম্পর্কে জিজ্ঞাসা করলেন।" },
+  { common: "Try", advanced: "Endeavor", meaningBn: "চেষ্টা করা", exampleEn: "She endeavored to improve her English skills.", exampleBn: "তিনি তার ইংরেজি দক্ষতা উন্নত করার চেষ্টা করলেন।" },
+  { common: "Move", advanced: "Relocate", meaningBn: "স্থানান্তর করা", exampleEn: "The company decided to relocate its office.", exampleBn: "কোম্পানি তার অফিস স্থানান্তর করার সিদ্ধান্ত নিয়েছে।" },
+  { common: "Call", advanced: "Summon", meaningBn: "ডাকানো", exampleEn: "The manager summoned the staff for a meeting.", exampleBn: "ম্যানেজার স্টাফদের একটি সভার জন্য ডেকেছেন।" },
+  { common: "Good", advanced: "Superb", meaningBn: "অসাধারণ", exampleEn: "He gave a superb performance in the play.", exampleBn: "নাটকে তিনি অসাধারণ পারফরম্যান্স দেখিয়েছেন।" },
+  { common: "Bad", advanced: "Adverse", meaningBn: "প্রতিকূল", exampleEn: "Adverse weather affected the harvest.", exampleBn: "প্রতিকূল আবহাওয়া ফসলকে প্রভাবিত করেছে।" },
+  { common: "Big", advanced: "Enormous", meaningBn: "বিশাল", exampleEn: "They built an enormous shopping mall.", exampleBn: "তারা একটি বিশাল শপিং মল তৈরি করেছেন।" },
+  { common: "Small", advanced: "Tiny", meaningBn: "ক্ষুদ্র", exampleEn: "A tiny mistake caused the problem.", exampleBn: "একটি ক্ষুদ্র ভুল সমস্যার কারণ হয়।" },
+  { common: "Love", advanced: "Adore", meaningBn: "ভালোবাসা করা", exampleEn: "She adores her grandparents.", exampleBn: "তিনি তার দাদা-দাদীকে ভালোবাসেন।" },
+  { common: "Hate", advanced: "Loathe", meaningBn: "ঘৃণা করা", exampleEn: "He loathes dishonesty.", exampleBn: "তিনি অসততাকে ঘৃণা করেন।" },
+  { common: "Fast", advanced: "Rapid", meaningBn: "দ্রুত", exampleEn: "The patient made a rapid recovery.", exampleBn: "রোগী দ্রুত সুস্থ হয়ে উঠেছেন।" },
+  { common: "Slow", advanced: "Leisurely", meaningBn: "ধীর", exampleEn: "They took a leisurely walk in the park.", exampleBn: "তারা পার্কে ধীর গতিতে হাঁটলেন।" },
+  { common: "Help", advanced: "Support", meaningBn: "সাহায্য", exampleEn: "Friends support each other in difficult times.", exampleBn: "বন্ধুরা কঠিন সময়ে একে অপরকে সাহায্য করে।" },
+  { common: "Change", advanced: "Modify", meaningBn: "পরিবর্তন করা", exampleEn: "You can modify the settings anytime.", exampleBn: "আপনি যেকোনো সময় সেটিংস পরিবর্তন করতে পারেন।" },
+  { common: "Make", advanced: "Fabricate", meaningBn: "তৈরি করা", exampleEn: "The artist fabricated a sculpture from metal.", exampleBn: "শিল্পী ধাতু দিয়ে একটি ভাস্কর্য তৈরি করেছেন।" },
+  { common: "Think", advanced: "Deliberate", meaningBn: "বিবেচনা করা", exampleEn: "They deliberated before making a final decision.", exampleBn: "তারা চূড়ান্ত সিদ্ধান্ত নেওয়ার আগে বিবেচনা করলেন।" },
+  { common: "Important", advanced: "Integral", meaningBn: "অপরিহার্য", exampleEn: "Teamwork is integral to success.", exampleBn: "সাফল্যের জন্য দলগত কাজ অপরিহার্য।" },
+  { common: "Get", advanced: "Acquire", meaningBn: "অর্জন করা", exampleEn: "He acquired new skills through training.", exampleBn: "তিনি প্রশিক্ষণের মাধ্যমে নতুন দক্ষতা অর্জন করেছেন।" },
+  { common: "Use", advanced: "Employ", meaningBn: "ব্যবহার করা", exampleEn: "She employed advanced techniques in her research.", exampleBn: "তিনি তার গবেষণায় উন্নত প্রযুক্তি ব্যবহার করেছেন।" },
+  { common: "Say", advanced: "Pronounce", meaningBn: "বলা", exampleEn: "The teacher pronounced the word correctly.", exampleBn: "শিক্ষক শব্দটি সঠিকভাবে বললেন।" },
+  { common: "Go", advanced: "Proceed", meaningBn: "এগিয়ে যাওয়া", exampleEn: "After the introduction, the speaker proceeded with the lecture.", exampleBn: "পরিচয় পর, বক্তা লেকচারটি এগিয়ে নিলেন।" }
+];
